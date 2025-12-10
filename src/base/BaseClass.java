@@ -39,7 +39,7 @@ public class BaseClass {
      */
     @BeforeClass
     public void setUp() {
-    	System.setProperty("webdriver.gecko.driver", System.getenv("CHROME_DRIVER_PATH")));
+    	System.setProperty("webdriver.gecko.driver", System.getenv("CHROME_DRIVER_PATH"));
 		driver = new FirefoxDriver();
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
